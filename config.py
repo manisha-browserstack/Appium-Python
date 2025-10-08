@@ -1,5 +1,5 @@
-BROWSERSTACK_USERNAME = "manishasardar_HBC0EW"
-BROWSERSTACK_ACCESS_KEY = "9EPg5LWmsfP6VNDNXBjp"
+BROWSERSTACK_USERNAME = "browserstack_username"
+BROWSERSTACK_ACCESS_KEY = "browserstack_key"
 
 caps = {
     "platformName": "Android",
